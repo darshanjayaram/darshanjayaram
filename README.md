@@ -1,59 +1,90 @@
-# 👨‍💻 Darshan S J
 
-**Senior Software Engineer | AI Enthusiast**  
-📍 Bangalore, Karnataka, India  
-📧 darshansj.darshu@gmail.com | 📱 +917019963947
-🔗 [LinkedIn](https://www.linkedin.com/in/darshan-jayaram-b1049b169/)
+# 👋 Hi, I'm Darshan S J
 
----
+### Senior Full Stack Developer | Generative AI | Agentic AI | AI Application Development
 
-## 🧠 About Me
+📍 Bangalore, Karnataka, India
 
-Experienced Frontend Developer with 6 years of hands-on expertise in building responsive, accessible, and high-performance web applications. 
+**7.5 Years of Professional Experience** building scalable, responsive, and high-performance web applications, with growing expertise in Generative AI and intelligent application development.
+
+I am a Full Stack Developer passionate about combining modern web technologies with AI to build practical, intelligent, and user-centric solutions.
 
 ---
 
-## 🛠️ Skills
+## 🚀 About Me
 
-### Front-End
-- **Languages & Libraries**: HTML5, CSS3, JavaScript, React.js, Next.js
-- **Styling & UI**: SASS, Bootstrap, Material UI, Tailwind
-- **State Management**: Redux, Context API, Custom Hooks
-- **Testing**: React Testing Library, Jest
-- **Performance**: Lazy loading, Code splitting
-- **Accessibility & SEO**: Semantic HTML, Structured data
-
-### Back-End
-- **Technologies**: Node.js, Express.js, PHP
-- **Databases**: MongoDB, MySQL
-- **DevOps & Tooling**: Git, Bitbucket, JIRA
-
-### Methodologies
-- Agile
+- 💻 7.5 years of experience in Full Stack & Web Application Development.
+- ⚛️ Strong experience with React.js, Next.js, JavaScript, HTML5, CSS3 and modern UI frameworks.
+- 🔧 Backend development using PHP, Laravel, Node.js and Python.
+- 🤖 Exploring and building applications using Generative AI, Agentic AI and LLMs.
+- 🧠 Hands-on learning in Retrieval-Augmented Generation (RAG), AI Agents, Prompt Engineering and LLM integrations.
+- 🐍 Working with Python for AI application development and automation.
+- 🔗 Interested in AI-powered automation, intelligent workflows and scalable application architecture.
+- 🌱 Always learning, experimenting and building new technologies.
 
 ---
 
-## 🏆 Certifications
+## 🛠️ Technical Skills
 
-- **GUVI Zen Class Full Stack Developer Program**  
-  Covers React, Javascript, Redux, HTML, CSS, MongoDB, ExpressJS, NodeJS and MySQL
+### Frontend Development
+- React.js, Next.js, JavaScript, HTML5, CSS3
+- Bootstrap, Tailwind CSS, SASS/SCSS
+- Redux, Context API, Responsive UI
+- GSAP, UI/UX implementation
 
-- **React - The Complete Guide (2025)**  
-  Covers Next.js, Redux, and advanced React patterns
+### Backend Development
+- PHP, Laravel, Node.js, Express.js, Python
+- REST API Development & Integration
+- Authentication & Authorization
+- Backend Architecture
 
-- **GitHub Copilot for Developers (2025)**  
-  Leveraging AI to generate code, unit tests, and boost productivity
+### Database & Data
+- MySQL, MongoDB, SQL
+- Database Design & Optimization
+
+### Artificial Intelligence & Generative AI
+- Generative AI (GenAI)
+- Agentic AI & AI Agents
+- Retrieval-Augmented Generation (RAG)
+- Large Language Models (LLMs)
+- Prompt Engineering
+- LLM API Integration
+- AI-powered Application Development
+- Intelligent Workflow Automation
+- Python for AI Development
+
+### AI Tools & Development Ecosystem
+- OpenAI, OpenRouter, Ollama
+- Claude, AI Coding Assistants
+- GitHub Copilot
+- VS Code
+
+### Tools & Platforms
+- Git, GitHub, Bitbucket
+- Jira
+- Netlify
+- WordPress, WooCommerce
 
 ---
 
-## 🚀 Interests
+## 💡 What I'm Interested In
 
-- AI/ML integration in web development  
-- Full-stack architecture and performance optimization  
-- Community-driven learning and resource sharing 
+- Building intelligent applications powered by Generative AI.
+- Developing Agentic AI systems and autonomous workflows.
+- Implementing RAG-based knowledge retrieval systems.
+- Creating scalable full-stack applications.
+- Exploring practical applications of LLMs and AI automation.
 
 ---
 
-> 💡 *Let’s connect and build something impactful together!*
+## 🤝 Let's Connect
 
+I'm always interested in collaborating on innovative Full Stack, Generative AI and Agentic AI projects.
 
+- 💼 LinkedIn: [Darshan Jayaram](https://www.linkedin.com/in/darshan-jayaram/)
+- 🐙 GitHub: [darshanjayaram](https://github.com/darshanjayaram)
+- 📧 Email: Your Email Address
+
+---
+
+**"Building the future, one application at a time."** 🚀
