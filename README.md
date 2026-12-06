@@ -83,7 +83,7 @@ I'm always interested in collaborating on innovative Full Stack, Generative AI a
 
 - LinkedIn: [Darshan Jayaram](https://www.linkedin.com/in/darshan-jayaram/)
 - GitHub: [darshanjayaram](https://github.com/darshanjayaram)
-- Email: Your Email Address
+- Email: darshansj.darshu@gmail.com
 
 ---
 
