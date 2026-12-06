@@ -11,20 +11,20 @@ I am a Full Stack Developer passionate about combining modern web technologies w
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 💻 7.5 years of experience in Full Stack & Web Application Development.
-- ⚛️ Strong experience with React.js, Next.js, JavaScript, HTML5, CSS3 and modern UI frameworks.
-- 🔧 Backend development using PHP, Laravel, Node.js and Python.
-- 🤖 Exploring and building applications using Generative AI, Agentic AI and LLMs.
-- 🧠 Hands-on learning in Retrieval-Augmented Generation (RAG), AI Agents, Prompt Engineering and LLM integrations.
-- 🐍 Working with Python for AI application development and automation.
-- 🔗 Interested in AI-powered automation, intelligent workflows and scalable application architecture.
-- 🌱 Always learning, experimenting and building new technologies.
+- 7.5 years of experience in Full Stack & Web Application Development.
+- Strong experience with React.js, Next.js, JavaScript, HTML5, CSS3 and modern UI frameworks.
+- Backend development using PHP, Laravel, Node.js and Python.
+- Exploring and building applications using Generative AI, Agentic AI and LLMs.
+- Hands-on learning in Retrieval-Augmented Generation (RAG), AI Agents, Prompt Engineering and LLM integrations.
+- Working with Python for AI application development and automation.
+- Interested in AI-powered automation, intelligent workflows and scalable application architecture.
+- Always learning, experimenting and building new technologies.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 ### Frontend Development
 - React.js, Next.js, JavaScript, HTML5, CSS3
@@ -67,7 +67,7 @@ I am a Full Stack Developer passionate about combining modern web technologies w
 
 ---
 
-## 💡 What I'm Interested In
+## What I'm Interested In
 
 - Building intelligent applications powered by Generative AI.
 - Developing Agentic AI systems and autonomous workflows.
@@ -77,13 +77,13 @@ I am a Full Stack Developer passionate about combining modern web technologies w
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 I'm always interested in collaborating on innovative Full Stack, Generative AI and Agentic AI projects.
 
-- 💼 LinkedIn: [Darshan Jayaram](https://www.linkedin.com/in/darshan-jayaram/)
-- 🐙 GitHub: [darshanjayaram](https://github.com/darshanjayaram)
-- 📧 Email: Your Email Address
+- LinkedIn: [Darshan Jayaram](https://www.linkedin.com/in/darshan-jayaram/)
+- GitHub: [darshanjayaram](https://github.com/darshanjayaram)
+- Email: Your Email Address
 
 ---
 
